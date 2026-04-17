@@ -1,0 +1,29 @@
+# Python Environments
+venv/
+env/
+.env
+.env.example
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Vector Database and Metadata
+faiss_index.index
+faiss_meta.pkl
+
+# System Outputs and Reports
+reports/
+
+# User Documents (Keeps the folder but ignores the files inside)
+real_docs/*
+!real_docs/.gitkeep
+
+# Application / IDE / OS Files
+.DS_Store
+.idea/
+.vscode/
+*.swp

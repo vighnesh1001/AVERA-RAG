@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+langgraph
+sentence-transformers
+transformers
+faiss-cpu
+gradio
+pypdf
+pytest
+python-dotenv
+tiktoken
+nltk
+torch
